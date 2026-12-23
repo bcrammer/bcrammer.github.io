@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Règles de confidentialité · App Inter DLP</title>
+<meta name="description" content="Utilisation de Google Drive, contenu de l’analyse de disponibilité, stockage, destinataires et retrait de l’autorisation dans App Inter DLP.">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="marque.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#contenu" class="skip">Aller au contenu</a>
+<header><div class="wrap head">
+<a class="mark" href="./" aria-label="App Inter DLP, accueil"><img src="marque.svg" width="40" height="40" alt=""><span>App<b>Inter</b></span><small>DLP</small></a>
+<nav class="nav" aria-label="Menu principal"><a href="./">Accueil</a><a href="confidentialite.html" aria-current="page">Confidentialité</a><a href="conditions.html">Conditions</a></nav>
+<a class="contact" href="mailto:crammerbenjamin@gmail.com"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Assistance</a>
+</div></header>
+<main id="contenu">
+<section class="cover"><div class="wrap">
+<p class="kicker">App Inter DLP</p><h1>Règles de confidentialité</h1>
+<p class="lead">Ces règles expliquent comment le magasin utilise App Inter DLP pour envoyer son analyse de disponibilité à Google Drive et comment retirer cette autorisation.</p>
+<time class="date" datetime="2026-12-23">Mise à jour le 23 décembre 2026</time></div></section>
+<div class="wrap details">
+<nav class="toc" aria-label="Sommaire"><strong>Sur cette page</strong>
+<a href="#gestion">Qui utilise les données ?</a>
+<a href="#google">Accès à Google Drive</a>
+<a href="#contenu">Contenu et destinataires</a>
+<a href="#conservation">Stockage et conservation</a>
+<a href="#retrait">Retrait et suppression</a>
+<a href="#site">Visite de ces pages</a>
+</nav><div class="prose"><section id="gestion"><h2>Qui utilise les données ?</h2>
+<p>App Inter DLP est le module interne de suivi de la disponibilité en rayon du magasin. Le magasin détermine les personnes habilitées, le dossier de destination et l’usage de l’analyse. L’équipe chargée d’App Inter DLP répond à vos questions à l’adresse <a href="mailto:crammerbenjamin@gmail.com">crammerbenjamin@gmail.com</a>.</p>
+<p>Le magasin utilise ces informations pour organiser les contrôles en rayon et assurer la traçabilité des publications. Le recours à Google Drive est facultatif. En l’absence d’autorisation, la publication vers le mobile est indisponible et l’analyse reste consultable dans App Inter.</p></section>
+<section id="google"><h2>Accès à Google Drive</h2>
+<p>La connexion passe par l’écran de consentement de Google. L’administrateur sélectionne le dossier destiné au magasin. Le logiciel demande la portée <code>drive.file</code>, qui limite son accès aux fichiers créés avec l’application ou mis à sa disposition par l’utilisateur.</p>
+<ul><li><strong>Dossier choisi.</strong> Le logiciel vérifie son identifiant, son nom, son type, sa disponibilité et la possibilité d’y ajouter un fichier.</li>
+<li><strong>Fichier d’analyse.</strong> Il recherche le CSV prévu dans ce dossier. Il consulte son identifiant, son nom, son emplacement, ses propriétés de publication, son état, les droits d’écriture et son empreinte de contrôle. Ces informations servent à éviter les doublons et à vérifier le résultat de l’envoi.</li>
+<li><strong>Autorisation.</strong> Google délivre des jetons permettant l’envoi depuis App Inter et le renouvellement de l’accès. Le mot de passe Google reste chez Google.</li></ul>
+<p>App Inter DLP n’explore pas les autres dossiers du compte. L’utilisation et la transmission des informations issues des API Google sont limitées à cette fonctionnalité, conformément aux exigences d’utilisation limitée des <a href="https://developers.google.com/terms/api-services-user-data-policy">règles Google relatives aux données utilisateur</a>.</p></section>
+<section id="contenu"><h2>Contenu et destinataires</h2>
+<p>Chaque publication envoie à Google Drive un fichier CSV contenant une ligne par article pour l’ensemble du magasin. Il comprend notamment les dates, les codes EAN, les libellés, les rayons, les indicateurs de stock et de ventes, les alertes, les priorités, les consignes et l’état des contrôles.</p>
+<p>Les mots de passe, les jetons Google, les identifiants de connexion des employés, leurs noms et les commentaires de contrôle ne figurent pas dans ce CSV. Les fichiers sources restent dans l’environnement du magasin.</p>
+<p>Le dossier est accessible selon les droits accordés par son gestionnaire dans Google Drive. L’application mobile interne peut y récupérer l’analyse pour les responsables de rayon. Aucune donnée Google n’est vendue ni utilisée par App Inter DLP à des fins publicitaires, de profilage commercial ou d’entraînement de modèles d’intelligence artificielle.</p></section>
+<section id="conservation"><h2>Stockage et conservation</h2>
+<p>Les échanges avec Google passent par HTTPS. Le logiciel conserve sur le lecteur partagé du magasin, dans son espace de données protégées, les paramètres de connexion et le jeton de renouvellement nécessaires tant que la connexion est active. Ces éléments ne sont pas hébergés sur ce site.</p>
+<p>Une nouvelle publication met à jour le CSV existant. La dernière version reste dans le dossier Google Drive jusqu’à son remplacement ou sa suppression par une personne habilitée. Les éventuelles versions antérieures et la corbeille relèvent des paramètres de Google Drive.</p>
+<p>Le registre interne des envois contient notamment la date, l’auteur, la référence du fichier et le résultat. Il reste dans le magasin à des fins de suivi, sans effacement automatique par le module. La déconnexion conserve l’historique et les références nécessaires pour reconnaître le fichier existant. Les copies déjà récupérées par le mobile ou les sauvegardes sont gérées séparément par le magasin.</p></section>
+<section id="retrait"><h2>Retrait et suppression</h2>
+<p>Dans App Inter, l’administrateur peut ouvrir « Disponibilité rayon », puis « Publier sur Google Drive » et « Connexion Google du magasin ». Le bouton <strong>Déconnecter Google Drive</strong> retire les éléments d’authentification actifs du logiciel et demande à Google de révoquer l’autorisation. Le titulaire du compte peut aussi <a href="https://myaccount.google.com/connections">retirer l’accès depuis son compte Google</a>.</p>
+<p>Cette opération arrête les nouveaux envois. Pour supprimer le CSV existant, le gestionnaire du dossier doit le supprimer dans Google Drive. Pour une demande d’accès, de rectification, de suppression ou d’opposition concernant les données conservées par le magasin, contactez l’administrateur du magasin ou écrivez à <a href="mailto:crammerbenjamin@gmail.com">crammerbenjamin@gmail.com</a>. Précisez la date de la tournée concernée, sans joindre d’identifiant secret ni de fichier de connexion.</p>
+<p>Vous pouvez également adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p></section>
+<section id="site"><h2>Visite de ces pages</h2>
+<p>Ces pages d’information ne comportent ni formulaire de connexion, ni outil de mesure d’audience, ni publicité. Elles sont hébergées par GitHub Pages. GitHub enregistre notamment l’adresse IP des visiteurs pour la sécurité du service. Consultez la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a> pour en savoir plus.</p>
+<p>Les mises à jour de ces règles sont publiées sur cette page avec leur date. Vous pouvez aussi consulter nos <a href="conditions.html">conditions d’utilisation</a>.</p></section></div>
+</div>
+</main>
+<footer><div class="wrap"><div class="footin"><a class="footbrand" href="./">App Inter DLP</a>
+<nav class="footlinks" aria-label="Liens utiles"><a href="confidentialite.html">Règles de confidentialité</a><a href="conditions.html">Conditions d’utilisation</a></nav></div>
+<p class="footnote">Assistance et demandes relatives aux données · <a href="mailto:crammerbenjamin@gmail.com">crammerbenjamin@gmail.com</a></p></div></footer>
+</body></html>

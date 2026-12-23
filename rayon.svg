@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 440" fill="none">
+<title>Un emplacement vide repéré sur une étagère</title>
+<defs>
+ <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#eadcc3"/></linearGradient>
+ <linearGradient id="glass"><stop stop-color="#cc4920"/><stop offset=".18" stop-color="#fd9254"/><stop offset=".73" stop-color="#ec6538"/><stop offset="1" stop-color="#ad2924"/></linearGradient>
+ <linearGradient id="green"><stop stop-color="#134a41"/><stop offset=".32" stop-color="#277260"/><stop offset="1" stop-color="#0b443d"/></linearGradient>
+ <linearGradient id="navy"><stop stop-color="#162138"/><stop offset=".42" stop-color="#465776"/><stop offset="1" stop-color="#202d45"/></linearGradient>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#f6f7fa"/><stop offset="1" stop-color="#cfd2da"/></linearGradient>
+ <linearGradient id="lens" x2=".75" y2="1"><stop stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#ffe2d3" stop-opacity=".67"/></linearGradient>
+ <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.4" fill="#817a77" opacity=".23"/></pattern>
+ <filter id="shadow" x="-35%" y="-35%" width="180%" height="190%"><feDropShadow dx="3" dy="10" stdDeviation="9" flood-color="#3c2326" flood-opacity=".14"/></filter>
+ <g id="jus">
+  <path d="M17 7h20v13q0 7 9 14 7 6 7 15v55q0 7-7 7H8q-7 0-7-7V49q0-9 7-15 9-7 9-14z" fill="url(#glass)"/>
+  <rect x="14" width="26" height="12" rx="3" fill="#23314a"/><path d="M17 3v6m4-6v6m4-6v6m4-6v6" stroke="#64758c" stroke-width="2"/>
+  <path d="M20 24q-2 8-8 12t-6 10" stroke="#fff" stroke-width="3" opacity=".5" stroke-linecap="round"/>
+  <path d="M1 50h52v46H1z" fill="url(#cream)"/><circle cx="27" cy="76" r="13" fill="#ff9935"/><path d="M26 64q2-9 13-7-2 10-13 7" fill="#2a7754"/><path d="M23 68q-7 3-5 11" stroke="#ffe0a2" stroke-width="2.6" stroke-linecap="round"/>
+ </g>
+ <g id="pack">
+  <path d="M0 26 12 7h41l12 19v92H0z" fill="#f3e7d2"/>
+  <path d="M12 0h41v9H12z" fill="#fffdf6"/><path d="M53 8 65 26v92H49V26Z" fill="#bec3cd"/><path d="M49 26H0L12 8h41z" fill="#fcf5e4"/>
+  <path d="M0 26h49v92H0z" fill="url(#cream)"/><path d="M0 73q13-19 26-9t23-5v59H0z" fill="#4d7999"/><path d="M49 59h16v59H49z" fill="#345572"/>
+  <path d="M25 35q-8 11-8 15a8 8 0 0 0 16 0q0-4-8-15" fill="#4d7999"/>
+  <path d="M11 92h27m-23 6h19" stroke="#c7e2ee" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <g id="sac">
+  <path d="M4 3h62l-3 15q8 33 4 54l3 21H0l3-21q-4-22 4-54Z" fill="url(#green)"/>
+  <path d="M7 12h55M5 86h60" stroke="#629482" stroke-width="2"/>
+  <path d="M9 29q17-9 31-4t24 1l2 38q-15 6-29 1T4 68Z" fill="#f9da8d"/>
+  <path d="M34 59V39m0 9c-10 0-14-6-14-12 8 1 14 5 14 12Zm0-3c11 0 14-7 14-14-8 0-14 6-14 14Zm0 10q6-10 15-9-3 9-15 9Z" fill="#246453" stroke="#246453" stroke-width="2"/>
+ </g>
+ <g id="conserve">
+  <rect y="3" width="63" height="77" rx="6" fill="url(#navy)"/><rect width="63" height="7" rx="3.5" fill="#e1cf9f"/><rect y="75" width="63" height="6" rx="3" fill="#e1cf9f"/>
+  <path d="M0 20h63v42H0z" fill="#fbdec7"/><path d="M15 49a17 17 0 0 1 34 0Z" fill="#cc2c3b"/><path d="M31 34q-3-10-11-8 1 8 11 8Zm0 0q3-10 12-8-3 8-12 8Z" fill="#226450"/><path d="M24 39q-4 3-4 6" stroke="#ffb5a3" stroke-width="2.4" stroke-linecap="round"/>
+ </g>
+ <g id="prix"><rect width="40" height="16" rx="2.3" fill="white"/><path d="M4 5h19M4 10h11" stroke="#9fa9b3" stroke-width="2.3"/><rect x="27" y="3" width="10" height="10" rx="1.5" fill="#e6b958"/></g>
+ <g id="rayon"><path d="M11-7h437l13 8H0Z" fill="#bbb2a7"/><rect width="461" height="23" rx="3" fill="url(#metal)"/><path d="M4 22h454" stroke="#b5bdcc" stroke-width="3"/><use href="#prix" x="30" y="3"/><use href="#prix" x="161" y="3"/><use href="#prix" x="288" y="3"/><use href="#prix" x="390" y="3"/></g>
+</defs>
+<path d="M134 39Q226-9 358 12q143 19 183 140 39 143-76 219-77 52-210 54-126 0-197-88-67-88-22-182 35-72 98-116Z" fill="#faeae4"/>
+<ellipse cx="273" cy="384" rx="230" ry="15" fill="#392f38" opacity=".09"/>
+<g filter="url(#shadow)">
+ <rect x="51" y="42" width="429" height="332" rx="12" fill="#e3ddd5"/>
+ <rect x="63" y="51" width="404" height="313" rx="6" fill="#f5f0e9"/>
+ <rect x="63" y="51" width="404" height="313" fill="url(#grid)"/>
+ <rect x="51" y="41" width="429" height="13" rx="5" fill="#2e384a"/>
+ <path d="M64 205h403v21H64z" fill="#392b31" opacity=".075"/>
+ <g transform="translate(35 184)"><use href="#rayon"/></g>
+ <g transform="translate(35 340)"><use href="#rayon"/></g>
+ <path d="M52 363h428v15H52z" fill="#364559"/><path d="M57 378h31v7H57zm387 0h31v7h-31z" fill="#1e2432"/>
+ <use href="#jus" x="78" y="70"/><use href="#jus" x="137" y="70"/><use href="#jus" x="196" y="70"/>
+ <use href="#sac" x="304" y="88"/><use href="#sac" x="383" y="88"/>
+ <use href="#pack" x="78" y="218"/><use href="#pack" x="148" y="218"/>
+ <use href="#conserve" x="231" y="255"/>
+ <path d="M337 239h-12v17m90-17h11v17m-11 60h11v-17m-89 17h-12v-17" stroke="#c41630" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g filter="url(#shadow)">
+ <path d="M438 324l76 73" stroke="#232e42" stroke-width="26"/><path d="M464 349l63 60" stroke="#c41630" stroke-width="38" stroke-linecap="round"/><path d="M466 343l63 60" stroke="#ee5260" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="382" cy="270" r="87" fill="url(#lens)" stroke="#192637" stroke-width="14"/>
+ <circle cx="382" cy="270" r="80" stroke="white" stroke-width="3"/><path d="M314 269q0-43 43-62" stroke="white" stroke-width="8" stroke-linecap="round"/>
+ <rect x="358" y="232" width="48" height="74" rx="8" stroke="#c41630" stroke-width="4" stroke-dasharray="8 7"/>
+ <path d="M380 253v18" stroke="#c41630" stroke-width="7" stroke-linecap="round"/><circle cx="380" cy="284" r="4" fill="#c41630"/>
+</g>
+<path d="m474 196 23-19m-8 41 29-8m-60-29 13-27" stroke="#c41630" stroke-width="6" stroke-linecap="round"/>
+</svg>
